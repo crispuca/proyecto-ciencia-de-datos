@@ -9,5 +9,5 @@ airflow-webserver.pid
 webserver_config.py
 airflow.cfg
 airflow.db
-dags/output/*.csv
+**/output/*.csv
 include/*.csv
